@@ -1,4 +1,4 @@
-# Registro de equipos – TRIADA SPORT
+# Registro de equipos – TRIADA SPORT Saba Burjanadze y Davit Gvaramia
 
 **Proyecto intermodular · Actividad 3**
 
